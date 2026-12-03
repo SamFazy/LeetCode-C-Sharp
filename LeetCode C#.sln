@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.9.34701.34
+# Visual Studio Version 18
+VisualStudioVersion = 18.11.12324.101 stable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "0001. Two Sum", "0001. Two Sum\0001. Two Sum.csproj", "{317A3A10-C73D-4BEE-B344-23AA10C92587}"
 EndProject
@@ -94,6 +94,8 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "0138. Copy List with Random Pointer", "0138. Copy List with Random Pointer\0138. Copy List with Random Pointer.csproj", "{F198FDE3-D683-468A-AA4B-E72794C8FBD1}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "0287. Find the Duplicate Number", "0287. Find the Duplicate Number\0287. Find the Duplicate Number.csproj", "{8FAD6A19-67B6-4FBA-92C6-1531A14AC52F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "1202. Smallest String With Swaps", "1202. Smallest String With Swaps\1202. Smallest String With Swaps.csproj", "{D78E9EE4-4E9A-4ACC-AD51-E119B4881030}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -285,6 +287,10 @@ Global
 		{8FAD6A19-67B6-4FBA-92C6-1531A14AC52F}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{8FAD6A19-67B6-4FBA-92C6-1531A14AC52F}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{8FAD6A19-67B6-4FBA-92C6-1531A14AC52F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D78E9EE4-4E9A-4ACC-AD51-E119B4881030}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D78E9EE4-4E9A-4ACC-AD51-E119B4881030}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D78E9EE4-4E9A-4ACC-AD51-E119B4881030}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D78E9EE4-4E9A-4ACC-AD51-E119B4881030}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
